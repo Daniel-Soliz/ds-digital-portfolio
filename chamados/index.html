@@ -30,11 +30,14 @@ const $=id=>document.getElementById(id),M=['Jan','Fev','Mar','Abr','Mai','Jun','
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const F={mes:'',categoria:'',local:''};let D=[];
 const nome=(k,v)=>k==='mes'?M[v-1]+(v.length>4?'':''):v;
+function campos(l,sep){const r=[''];let q=false;
+  for(let i=0;i<l.length;i++){const c=l[i];if(c==='"'){if(q&&l[i+1]==='"'){r[r.length-1]+='"';i++}else q=!q}else if(c===sep&&!q)r.push('');else r[r.length-1]+=c}
+  return r}
 function ler(txt){
   const L=txt.replace(/^\uFEFF/,'').trim().split(/\r?\n/),sep=L[0].includes(';')?';':',',H=L[0].split(sep).map(s=>s.trim());
   const falta=['id','data','categoria','local','horas_solucao','prazo_horas'].filter(c=>!H.includes(c));
   if(falta.length)throw Error('Faltam colunas no CSV: '+falta.join(', '));
-  return L.slice(1).filter(Boolean).map(l=>{const o={};l.split(sep).forEach((v,i)=>o[H[i]]=v.trim());
+  return L.slice(1).filter(Boolean).map(l=>{const o={};campos(l,sep).forEach((v,i)=>o[H[i]]=v.trim());
     o.h=parseFloat(String(o.horas_solucao).replace(',','.'));o.ok=o.h<=parseFloat(o.prazo_horas);
     const br=o.data.match(/^(\d\d)\/(\d\d)\/(\d{4})$/);if(br)o.data=br[3]+'-'+br[2]+'-'+br[1];
     o.mes=String(+o.data.slice(5,7));if(isNaN(o.h)||!M[o.mes-1])throw Error('Linha com data ou horas inválidas: '+l);return o});
