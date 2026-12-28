@@ -2,7 +2,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0b0f19;color:#eef2f7;font:14px system-ui,sans-serif}
 main{max-width:1100px;margin:auto;padding:14px}h1{font-size:22px;margin:4px 0}h2{font-size:14px;margin:0 0 10px}p.s{color:#9aa6b8;margin:0 0 12px}
-.f{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}select,button,.up{background:#151c2c;color:#eef2f7;border:1px solid #2a3550;border-radius:8px;padding:9px 10px;font:inherit;cursor:pointer}.up input{display:none}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}select,button,.up{background:#151c2c;color:#eef2f7;border:1px solid #2a3550;border-radius:8px;padding:9px 10px;font:inherit;cursor:pointer}.up input{display:none}a.up{color:#eef2f7;text-decoration:none}
 .g{display:grid;gap:10px;grid-template-columns:repeat(12,1fr)}.c{background:#121827;border:1px solid #222c42;border-radius:12px;padding:12px;grid-column:span 6;min-width:0}
 .k{grid-column:span 3}.k b{display:block;font-size:28px;color:#8fe3c0}.k span{color:#9aa6b8}.w{grid-column:span 12}
 .r{display:grid;grid-template-columns:42% 1fr 48px;gap:8px;align-items:center;width:100%;background:none;border:0;padding:4px 0;text-align:left;border-radius:4px}
@@ -14,7 +14,7 @@ main{max-width:1100px;margin:auto;padding:14px}h1{font-size:22px;margin:4px 0}h2
 @media(max-width:720px){.c{grid-column:span 12}.k{grid-column:span 6}}
 </style></head><body><main>
 <h1>Chamados de suporte de TI</h1><p class="s">Projeto de estudo de Daniel Soliz. Os dados de exemplo são fictícios. Toque em uma barra para filtrar.</p>
-<div class="f"><select id="mes" aria-label="Mês"></select><select id="categoria" aria-label="Categoria"></select><select id="local" aria-label="Local"></select><button id="limpar">Limpar filtros</button><label class="up">Carregar outro CSV<input type="file" id="arq" accept=".csv"></label></div>
+<div class="f"><select id="mes" aria-label="Mês"></select><select id="categoria" aria-label="Categoria"></select><select id="local" aria-label="Local"></select><button id="limpar">Limpar filtros</button><a class="up" href="modelo_chamados.csv" download="modelo_chamados.csv">Baixar modelo CSV</a><label class="up">Carregar outro CSV<input type="file" id="arq" accept=".csv"></label></div>
 <p id="erro" role="alert"></p>
 <div class="g">
 <div class="c k"><b id="k1"></b><span>chamados</span></div><div class="c k"><b id="k2"></b><span>tempo médio</span></div><div class="c k"><b id="k3"></b><span>no prazo</span></div><div class="c k"><b id="k4"></b><span>fora do prazo</span></div>
@@ -37,9 +37,9 @@ function ler(txt){
   const L=txt.replace(/^\uFEFF/,'').trim().split(/\r?\n/),sep=L[0].includes(';')?';':',',H=L[0].split(sep).map(s=>s.trim());
   const falta=['id','data','categoria','local','horas_solucao','prazo_horas'].filter(c=>!H.includes(c));
   if(falta.length)throw Error('Faltam colunas no CSV: '+falta.join(', '));
-  return L.slice(1).filter(Boolean).map(l=>{const o={};campos(l,sep).forEach((v,i)=>o[H[i]]=v.trim());
+  return L.slice(1).filter(l=>l.replace(/[;,\s]/g,'')).map(l=>{const o={};campos(l,sep).forEach((v,i)=>o[H[i]]=v.trim());
     o.h=parseFloat(String(o.horas_solucao).replace(',','.'));o.ok=o.h<=parseFloat(o.prazo_horas);
-    const br=o.data.match(/^(\d\d)\/(\d\d)\/(\d{4})$/);if(br)o.data=br[3]+'-'+br[2]+'-'+br[1];
+    const br=o.data.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);if(br)o.data=br[3]+'-'+br[2].padStart(2,'0')+'-'+br[1].padStart(2,'0');
     o.mes=String(+o.data.slice(5,7));if(isNaN(o.h)||!M[o.mes-1])throw Error('Linha com data ou horas inválidas: '+l);return o});
 }
 const sel=ig=>D.filter(o=>Object.keys(F).every(k=>k===ig||!F[k]||o[k]===F[k]));
@@ -68,7 +68,8 @@ function iniciar(txt){
 document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;F[b.dataset.k]=F[b.dataset.k]===b.dataset.v?'':b.dataset.v;desenhar()});
 for(const k in F)$(k).onchange=e=>{F[k]=e.target.value;desenhar()};
 $('limpar').onclick=()=>{for(const k in F)F[k]='';desenhar()};
+const texto=b=>{try{return new TextDecoder('utf-8',{fatal:true}).decode(b)}catch{return new TextDecoder('windows-1252').decode(b)}};
 const falhou=e=>$('erro').textContent=e.message;
-$('arq').onchange=e=>e.target.files[0]&&e.target.files[0].text().then(iniciar).catch(falhou);
+$('arq').onchange=e=>e.target.files[0]&&e.target.files[0].arrayBuffer().then(texto).then(iniciar).catch(falhou);
 fetch('chamados_ficticios.csv',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Não foi possível abrir os dados.');return r.text()}).then(iniciar).catch(falhou);
 </script></body></html>
