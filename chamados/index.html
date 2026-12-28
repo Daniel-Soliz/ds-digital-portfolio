@@ -1,7 +1,71 @@
-<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chamados de suporte</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:16px;color:#1d2733}.k{display:flex;gap:8px}.k div{flex:1;border:1px solid #dde3ea;border-radius:8px;padding:10px}.k b{font-size:26px;display:block}.r{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:14px}.r span{width:30%}.r i{height:16px;background:#2f6db5;border-radius:3px}</style>
-<h1>Chamados de suporte de TI em 2026</h1><p>Projeto de estudo de Daniel Soliz. Todos os dados são fictícios.</p>
-<div class=k><div><b>600</b>chamados</div><div><b>4,5 h</b>tempo médio de solução</div><div><b>86,0%</b>resolvidos em até 8 h</div></div>
-<h2>Chamados por categoria</h2><div class=r><span>Internet e rede</span><i style="width:55.0%"></i><b>136</b></div><div class=r><span>Computador lento</span><i style="width:48.5%"></i><b>120</b></div><div class=r><span>Impressora</span><i style="width:42.1%"></i><b>104</b></div><div class=r><span>Senha e acesso</span><i style="width:37.6%"></i><b>93</b></div><div class=r><span>Programas</span><i style="width:32.4%"></i><b>80</b></div><div class=r><span>Teclado, mouse e monitor</span><i style="width:27.1%"></i><b>67</b></div>
-<h2>Tempo médio de solução (horas)</h2><div class=r><span>Computador lento</span><i style="width:55.0%"></i><b>7,9</b></div><div class=r><span>Internet e rede</span><i style="width:36.9%"></i><b>5,3</b></div><div class=r><span>Programas</span><i style="width:35.5%"></i><b>5,1</b></div><div class=r><span>Impressora</span><i style="width:24.4%"></i><b>3,5</b></div><div class=r><span>Teclado, mouse e monitor</span><i style="width:16.0%"></i><b>2,3</b></div><div class=r><span>Senha e acesso</span><i style="width:9.1%"></i><b>1,3</b></div>
-<h2>Chamados por mês</h2><div class=r><span>Jan</span><i style="width:43.5%"></i><b>49</b></div><div class=r><span>Fev</span><i style="width:55.0%"></i><b>62</b></div><div class=r><span>Mar</span><i style="width:51.5%"></i><b>58</b></div><div class=r><span>Abr</span><i style="width:46.1%"></i><b>52</b></div><div class=r><span>Mai</span><i style="width:51.5%"></i><b>58</b></div><div class=r><span>Jun</span><i style="width:43.5%"></i><b>49</b></div><div class=r><span>Jul</span><i style="width:47.9%"></i><b>54</b></div><div class=r><span>Ago</span><i style="width:47.9%"></i><b>54</b></div><div class=r><span>Set</span><i style="width:55.0%"></i><b>62</b></div><div class=r><span>Out</span><i style="width:40.8%"></i><b>46</b></div><div class=r><span>Nov</span><i style="width:49.7%"></i><b>56</b></div></html>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard de chamados de TI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b0f19;color:#eef2f7;font:14px system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:14px}h1{font-size:22px;margin:4px 0}h2{font-size:14px;margin:0 0 10px}p.s{color:#9aa6b8;margin:0 0 12px}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}select,button,.up{background:#151c2c;color:#eef2f7;border:1px solid #2a3550;border-radius:8px;padding:9px 10px;font:inherit;cursor:pointer}.up input{display:none}
+.g{display:grid;gap:10px;grid-template-columns:repeat(12,1fr)}.c{background:#121827;border:1px solid #222c42;border-radius:12px;padding:12px;grid-column:span 6;min-width:0}
+.k{grid-column:span 3}.k b{display:block;font-size:28px;color:#8fe3c0}.k span{color:#9aa6b8}.w{grid-column:span 12}
+.r{display:grid;grid-template-columns:42% 1fr 48px;gap:8px;align-items:center;width:100%;background:none;border:0;padding:4px 0;text-align:left;border-radius:4px}
+.r i{display:block;height:16px;border-radius:4px;background:linear-gradient(90deg,#5b8cff,#8f7bff);transition:width .4s}.r em{font-style:normal;text-align:right}.off{opacity:.3}
+.m{display:flex;gap:4px;align-items:flex-end;height:180px}.m button{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;background:none;border:0;padding:0;font-size:11px}
+.m i{width:100%;background:linear-gradient(#8fe3c0,#3fa98a);border-radius:4px 4px 0 0;transition:height .4s}
+.d{width:150px;height:150px;border-radius:50%;margin:4px auto;display:grid;place-items:center}.d b{background:#121827;width:104px;height:104px;border-radius:50%;display:grid;place-items:center;font-size:22px}
+.t{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:left;padding:6px 8px;border-bottom:1px solid #222c42}
+@media(max-width:720px){.c{grid-column:span 12}.k{grid-column:span 6}}
+</style></head><body><main>
+<h1>Chamados de suporte de TI</h1><p class="s">Projeto de estudo de Daniel Soliz. Os dados de exemplo são fictícios. Toque em uma barra para filtrar.</p>
+<div class="f"><select id="mes" aria-label="Mês"></select><select id="categoria" aria-label="Categoria"></select><select id="local" aria-label="Local"></select><button id="limpar">Limpar filtros</button><label class="up">Carregar outro CSV<input type="file" id="arq" accept=".csv"></label></div>
+<p id="erro" role="alert"></p>
+<div class="g">
+<div class="c k"><b id="k1"></b><span>chamados</span></div><div class="c k"><b id="k2"></b><span>tempo médio</span></div><div class="c k"><b id="k3"></b><span>no prazo</span></div><div class="c k"><b id="k4"></b><span>fora do prazo</span></div>
+<div class="c w"><h2>Chamados por mês</h2><div class="m" id="gm"></div></div>
+<div class="c"><h2>Chamados por categoria</h2><div id="gc"></div></div>
+<div class="c"><h2>Cumprimento de prazo</h2><div class="d" id="gd"><b></b></div></div>
+<div class="c"><h2>Tempo médio por categoria (horas)</h2><div id="gt"></div></div>
+<div class="c"><h2>Chamados por local</h2><div id="gl"></div></div>
+<div class="c w"><h2>Últimos chamados do filtro</h2><div class="t"><table id="tb"></table></div></div>
+</div></main>
+<script>
+const $=id=>document.getElementById(id),M=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const F={mes:'',categoria:'',local:''};let D=[];
+const nome=(k,v)=>k==='mes'?M[v-1]+(v.length>4?'':''):v;
+function ler(txt){
+  const L=txt.replace(/^\uFEFF/,'').trim().split(/\r?\n/),sep=L[0].includes(';')?';':',',H=L[0].split(sep).map(s=>s.trim());
+  const falta=['id','data','categoria','local','horas_solucao','prazo_horas'].filter(c=>!H.includes(c));
+  if(falta.length)throw Error('Faltam colunas no CSV: '+falta.join(', '));
+  return L.slice(1).filter(Boolean).map(l=>{const o={};l.split(sep).forEach((v,i)=>o[H[i]]=v.trim());
+    o.h=parseFloat(String(o.horas_solucao).replace(',','.'));o.ok=o.h<=parseFloat(o.prazo_horas);
+    const br=o.data.match(/^(\d\d)\/(\d\d)\/(\d{4})$/);if(br)o.data=br[3]+'-'+br[2]+'-'+br[1];
+    o.mes=String(+o.data.slice(5,7));if(isNaN(o.h)||!M[o.mes-1])throw Error('Linha com data ou horas inválidas: '+l);return o});
+}
+const sel=ig=>D.filter(o=>Object.keys(F).every(k=>k===ig||!F[k]||o[k]===F[k]));
+const media=a=>a.length?a.reduce((s,o)=>s+o.h,0)/a.length:0;
+const br=n=>n.toFixed(1).replace('.',',');
+const grupos=k=>[...new Set(D.map(o=>o[k]))];
+function barras(el,campo,calc,fmt){
+  const base=sel(campo),v=grupos(campo).map(g=>[g,calc(base.filter(o=>o[campo]===g))]).sort((a,b)=>b[1]-a[1]),max=Math.max(1,...v.map(x=>x[1]));
+  $(el).innerHTML=v.map(([g,n])=>`<button class="r ${F[campo]&&F[campo]!==g?'off':''}" data-k="${campo}" data-v="${esc(g)}"><span>${esc(g)}</span><span><i style="width:${n/max*100}%"></i></span><em>${fmt(n)}</em></button>`).join('');
+}
+function desenhar(){
+  const a=sel(),ok=a.filter(o=>o.ok).length,p=a.length?ok/a.length*100:0;
+  $('k1').textContent=a.length;$('k2').textContent=br(media(a))+' h';$('k3').textContent=br(p)+'%';$('k4').textContent=a.length-ok;
+  const b=sel('mes'),n=M.map((_,i)=>b.filter(o=>o.mes===String(i+1)).length),max=Math.max(1,...n);
+  $('gm').innerHTML=n.map((v,i)=>`<button class="${F.mes&&F.mes!==String(i+1)?'off':''}" data-k="mes" data-v="${i+1}">${v}<i style="height:${v/max*80}%"></i>${M[i]}</button>`).join('');
+  barras('gc','categoria',x=>x.length,v=>v);barras('gt','categoria',media,br);barras('gl','local',x=>x.length,v=>v);
+  $('gd').style.background=`conic-gradient(#8fe3c0 ${p}%,#ff8f8f 0)`;$('gd').firstChild.textContent=br(p)+'%';
+  $('tb').innerHTML='<tr><th>Nº</th><th>Data</th><th>Categoria</th><th>Local</th><th>Horas</th><th>Prazo</th></tr>'+a.slice(-8).reverse().map(o=>`<tr><td>${esc(o.id)}</td><td>${esc(o.data.split('-').reverse().join('/'))}</td><td>${esc(o.categoria)}</td><td>${esc(o.local)}</td><td>${br(o.h)}</td><td>${o.ok?'No prazo':'Atrasado'}</td></tr>`).join('');
+  for(const k in F)$(k).value=F[k];
+}
+function iniciar(txt){
+  D=ler(txt);for(const k in F){F[k]='';const g=grupos(k).sort((x,y)=>k==='mes'?x-y:x.localeCompare(y,'pt'));
+    $(k).innerHTML=`<option value="">${{mes:'Todos os meses',categoria:'Todas as categorias',local:'Todos os locais'}[k]}</option>`+g.map(v=>`<option value="${esc(v)}">${esc(nome(k,v))}</option>`).join('')}
+  $('erro').textContent='';desenhar();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;F[b.dataset.k]=F[b.dataset.k]===b.dataset.v?'':b.dataset.v;desenhar()});
+for(const k in F)$(k).onchange=e=>{F[k]=e.target.value;desenhar()};
+$('limpar').onclick=()=>{for(const k in F)F[k]='';desenhar()};
+const falhou=e=>$('erro').textContent=e.message;
+$('arq').onchange=e=>e.target.files[0]&&e.target.files[0].text().then(iniciar).catch(falhou);
+fetch('chamados_ficticios.csv',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Não foi possível abrir os dados.');return r.text()}).then(iniciar).catch(falhou);
+</script></body></html>
