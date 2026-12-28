@@ -1,0 +1,601 @@
+﻿id,data,categoria,local,horas_solucao,prazo_horas,no_prazo
+1,2026-01-01,Internet e rede,Sala 1,2.9,8,Sim
+2,2026-01-01,Impressora,Sala 1,7.5,8,Sim
+3,2026-01-02,Computador lento,Recepção,3.7,8,Sim
+4,2026-01-05,Impressora,Sala 2,3.3,8,Sim
+5,2026-01-05,Impressora,Sala 1,4.1,8,Sim
+6,2026-01-05,Internet e rede,Sala 1,4.2,8,Sim
+7,2026-01-05,Impressora,Sala 2,1.5,8,Sim
+8,2026-01-06,Programas,Sala 1,1.9,8,Sim
+9,2026-01-06,Programas,Recepção,1.9,8,Sim
+10,2026-01-07,"Teclado, mouse e monitor",Sala 2,1.3,8,Sim
+11,2026-01-07,Impressora,Recepção,11.5,8,Não
+12,2026-01-07,Internet e rede,Sala 2,4.4,8,Sim
+13,2026-01-08,Impressora,Sala 1,2.9,8,Sim
+14,2026-01-08,Impressora,Sala 2,3.0,8,Sim
+15,2026-01-12,Internet e rede,Recepção,9.4,8,Não
+16,2026-01-12,Internet e rede,Recepção,4.7,8,Sim
+17,2026-01-12,Computador lento,Recepção,7.0,8,Sim
+18,2026-01-13,Internet e rede,Recepção,2.6,8,Sim
+19,2026-01-13,Senha e acesso,Sala 2,1.4,8,Sim
+20,2026-01-14,Programas,Sala 2,6.4,8,Sim
+21,2026-01-15,Senha e acesso,Sala 2,1.1,8,Sim
+22,2026-01-15,Senha e acesso,Sala 1,0.4,8,Sim
+23,2026-01-16,Internet e rede,Sala 1,4.1,8,Sim
+24,2026-01-16,Impressora,Recepção,0.5,8,Sim
+25,2026-01-19,Computador lento,Sala 2,6.4,8,Sim
+26,2026-01-19,Impressora,Sala 2,2.5,8,Sim
+27,2026-01-19,Impressora,Recepção,7.5,8,Sim
+28,2026-01-19,Impressora,Sala 1,1.3,8,Sim
+29,2026-01-19,Internet e rede,Sala 2,4.7,8,Sim
+30,2026-01-19,"Teclado, mouse e monitor",Sala 1,2.7,8,Sim
+31,2026-01-20,Internet e rede,Sala 2,2.3,8,Sim
+32,2026-01-20,Computador lento,Sala 1,7.5,8,Sim
+33,2026-01-20,Programas,Recepção,5.6,8,Sim
+34,2026-01-21,Impressora,Sala 1,1.3,8,Sim
+35,2026-01-21,Computador lento,Sala 2,6.6,8,Sim
+36,2026-01-22,Impressora,Sala 2,1.5,8,Sim
+37,2026-01-22,Senha e acesso,Recepção,1.1,8,Sim
+38,2026-01-23,Internet e rede,Sala 2,1.2,8,Sim
+39,2026-01-26,Senha e acesso,Recepção,0.3,8,Sim
+40,2026-01-26,Computador lento,Sala 1,1.3,8,Sim
+41,2026-01-26,Internet e rede,Sala 2,4.3,8,Sim
+42,2026-01-27,Impressora,Sala 2,3.6,8,Sim
+43,2026-01-27,Computador lento,Sala 1,39.0,8,Não
+44,2026-01-28,Computador lento,Sala 2,9.8,8,Não
+45,2026-01-28,Senha e acesso,Sala 1,3.9,8,Sim
+46,2026-01-28,Internet e rede,Sala 2,1.1,8,Sim
+47,2026-01-28,Senha e acesso,Recepção,1.7,8,Sim
+48,2026-01-29,Impressora,Recepção,0.7,8,Sim
+49,2026-01-30,Impressora,Sala 1,3.4,8,Sim
+50,2026-02-02,Computador lento,Recepção,7.9,8,Sim
+51,2026-02-02,Internet e rede,Sala 1,13.2,8,Não
+52,2026-02-02,Programas,Recepção,14.2,8,Não
+53,2026-02-02,Computador lento,Sala 1,11.2,8,Não
+54,2026-02-02,Programas,Sala 2,3.1,8,Sim
+55,2026-02-02,Computador lento,Recepção,18.9,8,Não
+56,2026-02-03,Impressora,Recepção,6.0,8,Sim
+57,2026-02-04,"Teclado, mouse e monitor",Recepção,1.8,8,Sim
+58,2026-02-04,Internet e rede,Sala 2,11.1,8,Não
+59,2026-02-04,Internet e rede,Sala 1,9.1,8,Não
+60,2026-02-04,Senha e acesso,Sala 2,0.3,8,Sim
+61,2026-02-04,Computador lento,Sala 2,2.8,8,Sim
+62,2026-02-05,Programas,Recepção,11.0,8,Não
+63,2026-02-05,Senha e acesso,Recepção,1.0,8,Sim
+64,2026-02-06,Senha e acesso,Sala 2,1.0,8,Sim
+65,2026-02-06,Internet e rede,Recepção,13.5,8,Não
+66,2026-02-06,Senha e acesso,Recepção,1.1,8,Sim
+67,2026-02-09,Internet e rede,Sala 1,3.1,8,Sim
+68,2026-02-09,Internet e rede,Sala 1,2.8,8,Sim
+69,2026-02-09,Computador lento,Sala 1,1.7,8,Sim
+70,2026-02-09,Internet e rede,Sala 1,2.5,8,Sim
+71,2026-02-09,Programas,Recepção,1.7,8,Sim
+72,2026-02-09,Internet e rede,Sala 2,13.2,8,Não
+73,2026-02-10,Impressora,Sala 1,5.4,8,Sim
+74,2026-02-11,Computador lento,Recepção,7.6,8,Sim
+75,2026-02-11,Impressora,Sala 1,2.5,8,Sim
+76,2026-02-11,Internet e rede,Sala 1,2.7,8,Sim
+77,2026-02-12,Internet e rede,Sala 1,5.8,8,Sim
+78,2026-02-13,Programas,Recepção,1.9,8,Sim
+79,2026-02-13,Computador lento,Sala 1,7.7,8,Sim
+80,2026-02-13,Computador lento,Recepção,6.2,8,Sim
+81,2026-02-16,Computador lento,Sala 1,3.6,8,Sim
+82,2026-02-16,Senha e acesso,Sala 1,0.6,8,Sim
+83,2026-02-16,Senha e acesso,Sala 2,0.8,8,Sim
+84,2026-02-16,Programas,Sala 1,11.1,8,Não
+85,2026-02-16,Internet e rede,Recepção,5.0,8,Sim
+86,2026-02-16,Impressora,Recepção,7.7,8,Sim
+87,2026-02-16,Programas,Sala 2,4.7,8,Sim
+88,2026-02-16,Senha e acesso,Sala 1,1.5,8,Sim
+89,2026-02-16,Internet e rede,Sala 2,10.5,8,Não
+90,2026-02-16,Senha e acesso,Sala 1,1.3,8,Sim
+91,2026-02-16,Internet e rede,Sala 1,2.5,8,Sim
+92,2026-02-16,Computador lento,Sala 1,5.9,8,Sim
+93,2026-02-16,Internet e rede,Sala 1,8.0,8,Sim
+94,2026-02-17,Impressora,Sala 1,6.7,8,Sim
+95,2026-02-18,Internet e rede,Sala 1,1.4,8,Sim
+96,2026-02-18,Senha e acesso,Sala 2,1.0,8,Sim
+97,2026-02-18,Senha e acesso,Sala 2,3.4,8,Sim
+98,2026-02-19,Impressora,Sala 2,0.8,8,Sim
+99,2026-02-20,Impressora,Sala 2,3.2,8,Sim
+100,2026-02-20,Internet e rede,Sala 1,1.1,8,Sim
+101,2026-02-23,"Teclado, mouse e monitor",Sala 1,1.5,8,Sim
+102,2026-02-23,Programas,Recepção,5.0,8,Sim
+103,2026-02-23,Senha e acesso,Sala 1,2.2,8,Sim
+104,2026-02-23,Internet e rede,Sala 1,4.2,8,Sim
+105,2026-02-23,Impressora,Sala 2,8.6,8,Não
+106,2026-02-23,Senha e acesso,Sala 1,1.0,8,Sim
+107,2026-02-25,Senha e acesso,Sala 2,0.6,8,Sim
+108,2026-02-25,Impressora,Recepção,4.4,8,Sim
+109,2026-02-26,"Teclado, mouse e monitor",Recepção,3.7,8,Sim
+110,2026-02-26,Impressora,Recepção,2.6,8,Sim
+111,2026-02-27,"Teclado, mouse e monitor",Sala 1,1.0,8,Sim
+112,2026-03-02,Programas,Sala 1,3.9,8,Sim
+113,2026-03-02,Computador lento,Sala 1,4.1,8,Sim
+114,2026-03-02,Programas,Sala 2,2.9,8,Sim
+115,2026-03-02,Senha e acesso,Sala 1,0.3,8,Sim
+116,2026-03-02,Senha e acesso,Sala 2,3.1,8,Sim
+117,2026-03-04,Internet e rede,Sala 2,2.0,8,Sim
+118,2026-03-04,Impressora,Sala 1,3.1,8,Sim
+119,2026-03-04,Computador lento,Sala 2,8.9,8,Não
+120,2026-03-05,Computador lento,Sala 1,3.3,8,Sim
+121,2026-03-06,Senha e acesso,Recepção,1.0,8,Sim
+122,2026-03-09,Senha e acesso,Sala 1,1.2,8,Sim
+123,2026-03-09,Impressora,Sala 2,2.6,8,Sim
+124,2026-03-09,Impressora,Sala 1,2.8,8,Sim
+125,2026-03-09,Computador lento,Sala 1,6.9,8,Sim
+126,2026-03-09,Impressora,Sala 1,0.6,8,Sim
+127,2026-03-09,Computador lento,Sala 1,14.5,8,Não
+128,2026-03-09,Computador lento,Recepção,4.4,8,Sim
+129,2026-03-09,Internet e rede,Sala 2,4.3,8,Sim
+130,2026-03-10,Senha e acesso,Sala 2,2.4,8,Sim
+131,2026-03-10,Computador lento,Recepção,9.3,8,Não
+132,2026-03-10,"Teclado, mouse e monitor",Recepção,1.6,8,Sim
+133,2026-03-11,Programas,Sala 2,2.7,8,Sim
+134,2026-03-13,Senha e acesso,Recepção,2.5,8,Sim
+135,2026-03-13,"Teclado, mouse e monitor",Sala 1,0.4,8,Sim
+136,2026-03-16,Computador lento,Sala 2,5.1,8,Sim
+137,2026-03-16,Computador lento,Sala 2,8.2,8,Não
+138,2026-03-16,Internet e rede,Recepção,11.7,8,Não
+139,2026-03-16,Senha e acesso,Recepção,0.3,8,Sim
+140,2026-03-16,"Teclado, mouse e monitor",Sala 2,1.8,8,Sim
+141,2026-03-16,Computador lento,Sala 1,2.6,8,Sim
+142,2026-03-16,Programas,Recepção,4.9,8,Sim
+143,2026-03-17,Programas,Sala 1,6.6,8,Sim
+144,2026-03-17,Senha e acesso,Recepção,1.8,8,Sim
+145,2026-03-18,Internet e rede,Recepção,4.7,8,Sim
+146,2026-03-18,Internet e rede,Sala 1,10.9,8,Não
+147,2026-03-18,Computador lento,Sala 2,7.4,8,Sim
+148,2026-03-18,"Teclado, mouse e monitor",Sala 2,4.1,8,Sim
+149,2026-03-18,Impressora,Recepção,1.3,8,Sim
+150,2026-03-19,Computador lento,Sala 2,12.8,8,Não
+151,2026-03-19,"Teclado, mouse e monitor",Sala 1,0.5,8,Sim
+152,2026-03-20,Internet e rede,Recepção,3.1,8,Sim
+153,2026-03-23,Internet e rede,Sala 2,1.6,8,Sim
+154,2026-03-23,Senha e acesso,Sala 2,0.8,8,Sim
+155,2026-03-23,Impressora,Sala 2,2.9,8,Sim
+156,2026-03-23,Internet e rede,Sala 2,16.8,8,Não
+157,2026-03-23,Senha e acesso,Sala 1,1.2,8,Sim
+158,2026-03-23,Computador lento,Recepção,5.3,8,Sim
+159,2026-03-23,"Teclado, mouse e monitor",Sala 1,0.9,8,Sim
+160,2026-03-23,Impressora,Sala 1,1.9,8,Sim
+161,2026-03-24,Internet e rede,Sala 1,5.6,8,Sim
+162,2026-03-24,Senha e acesso,Sala 2,0.3,8,Sim
+163,2026-03-25,"Teclado, mouse e monitor",Sala 2,3.2,8,Sim
+164,2026-03-25,Impressora,Recepção,4.1,8,Sim
+165,2026-03-25,Impressora,Sala 1,3.9,8,Sim
+166,2026-03-26,Internet e rede,Sala 2,6.5,8,Sim
+167,2026-03-30,"Teclado, mouse e monitor",Recepção,1.8,8,Sim
+168,2026-03-30,Impressora,Sala 1,3.5,8,Sim
+169,2026-03-30,Computador lento,Recepção,4.9,8,Sim
+170,2026-04-02,Programas,Sala 2,3.5,8,Sim
+171,2026-04-03,Impressora,Sala 1,3.3,8,Sim
+172,2026-04-03,Internet e rede,Recepção,1.9,8,Sim
+173,2026-04-06,Programas,Sala 1,3.3,8,Sim
+174,2026-04-06,Computador lento,Sala 2,7.5,8,Sim
+175,2026-04-06,Internet e rede,Recepção,1.6,8,Sim
+176,2026-04-06,Internet e rede,Recepção,5.7,8,Sim
+177,2026-04-06,Computador lento,Recepção,4.1,8,Sim
+178,2026-04-06,"Teclado, mouse e monitor",Recepção,1.1,8,Sim
+179,2026-04-07,Internet e rede,Sala 2,3.2,8,Sim
+180,2026-04-09,Impressora,Sala 1,4.1,8,Sim
+181,2026-04-09,"Teclado, mouse e monitor",Sala 1,5.5,8,Sim
+182,2026-04-13,Computador lento,Sala 1,5.0,8,Sim
+183,2026-04-13,Computador lento,Recepção,2.2,8,Sim
+184,2026-04-13,Senha e acesso,Sala 2,0.9,8,Sim
+185,2026-04-13,Internet e rede,Recepção,2.0,8,Sim
+186,2026-04-13,Computador lento,Sala 2,3.7,8,Sim
+187,2026-04-13,Programas,Sala 1,2.2,8,Sim
+188,2026-04-13,Computador lento,Sala 2,4.1,8,Sim
+189,2026-04-13,Programas,Sala 2,3.1,8,Sim
+190,2026-04-13,Senha e acesso,Sala 1,3.2,8,Sim
+191,2026-04-14,Programas,Sala 2,6.7,8,Sim
+192,2026-04-14,"Teclado, mouse e monitor",Sala 2,3.1,8,Sim
+193,2026-04-14,Senha e acesso,Sala 2,0.2,8,Sim
+194,2026-04-14,Computador lento,Recepção,4.3,8,Sim
+195,2026-04-15,Impressora,Sala 2,3.0,8,Sim
+196,2026-04-15,"Teclado, mouse e monitor",Recepção,4.7,8,Sim
+197,2026-04-15,"Teclado, mouse e monitor",Recepção,3.9,8,Sim
+198,2026-04-15,Internet e rede,Sala 2,3.5,8,Sim
+199,2026-04-15,Internet e rede,Sala 2,2.9,8,Sim
+200,2026-04-16,Impressora,Sala 1,5.2,8,Sim
+201,2026-04-20,"Teclado, mouse e monitor",Sala 1,2.6,8,Sim
+202,2026-04-20,Internet e rede,Sala 2,7.2,8,Sim
+203,2026-04-20,Computador lento,Recepção,10.7,8,Não
+204,2026-04-21,"Teclado, mouse e monitor",Recepção,0.6,8,Sim
+205,2026-04-21,"Teclado, mouse e monitor",Sala 2,3.9,8,Sim
+206,2026-04-21,Programas,Sala 2,8.4,8,Não
+207,2026-04-22,Senha e acesso,Sala 2,0.6,8,Sim
+208,2026-04-22,Internet e rede,Sala 1,4.1,8,Sim
+209,2026-04-24,Computador lento,Sala 1,8.1,8,Não
+210,2026-04-24,Impressora,Sala 1,0.9,8,Sim
+211,2026-04-24,Senha e acesso,Recepção,0.9,8,Sim
+212,2026-04-24,"Teclado, mouse e monitor",Sala 1,1.6,8,Sim
+213,2026-04-27,Senha e acesso,Recepção,1.1,8,Sim
+214,2026-04-27,Computador lento,Sala 2,13.8,8,Não
+215,2026-04-27,Computador lento,Sala 2,4.6,8,Sim
+216,2026-04-27,Senha e acesso,Recepção,0.6,8,Sim
+217,2026-04-27,Programas,Recepção,1.5,8,Sim
+218,2026-04-27,Computador lento,Recepção,1.6,8,Sim
+219,2026-04-29,Computador lento,Recepção,1.7,8,Sim
+220,2026-04-29,Senha e acesso,Recepção,0.9,8,Sim
+221,2026-04-30,Impressora,Sala 2,4.9,8,Sim
+222,2026-05-01,"Teclado, mouse e monitor",Recepção,1.2,8,Sim
+223,2026-05-04,Computador lento,Recepção,1.9,8,Sim
+224,2026-05-04,Programas,Sala 1,2.6,8,Sim
+225,2026-05-04,Impressora,Sala 1,2.4,8,Sim
+226,2026-05-04,Computador lento,Sala 1,5.2,8,Sim
+227,2026-05-04,Senha e acesso,Sala 2,1.2,8,Sim
+228,2026-05-05,Computador lento,Sala 2,10.4,8,Não
+229,2026-05-08,Programas,Sala 2,2.2,8,Sim
+230,2026-05-08,"Teclado, mouse e monitor",Sala 1,1.1,8,Sim
+231,2026-05-08,Computador lento,Sala 2,1.6,8,Sim
+232,2026-05-08,Impressora,Sala 2,5.2,8,Sim
+233,2026-05-11,Impressora,Sala 1,0.9,8,Sim
+234,2026-05-11,Programas,Sala 2,3.9,8,Sim
+235,2026-05-11,"Teclado, mouse e monitor",Recepção,3.0,8,Sim
+236,2026-05-11,"Teclado, mouse e monitor",Sala 1,1.8,8,Sim
+237,2026-05-11,Senha e acesso,Recepção,0.5,8,Sim
+238,2026-05-11,Computador lento,Sala 2,19.7,8,Não
+239,2026-05-11,Senha e acesso,Sala 1,3.2,8,Sim
+240,2026-05-12,Senha e acesso,Sala 2,0.6,8,Sim
+241,2026-05-12,Internet e rede,Sala 2,3.1,8,Sim
+242,2026-05-12,Internet e rede,Recepção,2.9,8,Sim
+243,2026-05-13,Computador lento,Recepção,17.2,8,Não
+244,2026-05-13,Computador lento,Sala 2,6.6,8,Sim
+245,2026-05-14,Computador lento,Recepção,3.3,8,Sim
+246,2026-05-14,Internet e rede,Sala 2,4.5,8,Sim
+247,2026-05-14,Computador lento,Sala 2,7.8,8,Sim
+248,2026-05-15,Senha e acesso,Sala 1,0.6,8,Sim
+249,2026-05-15,Senha e acesso,Sala 2,0.5,8,Sim
+250,2026-05-18,Internet e rede,Recepção,6.0,8,Sim
+251,2026-05-18,Internet e rede,Sala 2,6.0,8,Sim
+252,2026-05-18,Computador lento,Sala 1,6.8,8,Sim
+253,2026-05-18,Internet e rede,Sala 2,7.5,8,Sim
+254,2026-05-18,Programas,Recepção,4.9,8,Sim
+255,2026-05-18,Internet e rede,Sala 2,2.2,8,Sim
+256,2026-05-18,Internet e rede,Recepção,2.6,8,Sim
+257,2026-05-20,Programas,Sala 1,4.5,8,Sim
+258,2026-05-21,Programas,Recepção,3.0,8,Sim
+259,2026-05-21,"Teclado, mouse e monitor",Sala 2,1.3,8,Sim
+260,2026-05-25,Computador lento,Sala 2,2.4,8,Sim
+261,2026-05-25,Computador lento,Sala 1,7.6,8,Sim
+262,2026-05-25,Computador lento,Recepção,3.5,8,Sim
+263,2026-05-25,Internet e rede,Sala 2,5.3,8,Sim
+264,2026-05-25,Senha e acesso,Recepção,0.8,8,Sim
+265,2026-05-25,Internet e rede,Recepção,8.7,8,Não
+266,2026-05-26,Programas,Sala 1,7.9,8,Sim
+267,2026-05-27,Senha e acesso,Sala 2,0.9,8,Sim
+268,2026-05-27,Impressora,Sala 1,2.7,8,Sim
+269,2026-05-28,Impressora,Sala 2,1.8,8,Sim
+270,2026-05-28,Programas,Sala 1,5.9,8,Sim
+271,2026-05-28,"Teclado, mouse e monitor",Sala 2,0.9,8,Sim
+272,2026-05-28,Programas,Recepção,4.5,8,Sim
+273,2026-05-28,Impressora,Sala 1,2.4,8,Sim
+274,2026-05-28,Programas,Recepção,5.4,8,Sim
+275,2026-05-29,Computador lento,Recepção,6.7,8,Sim
+276,2026-05-29,Computador lento,Sala 1,8.0,8,Sim
+277,2026-05-29,Internet e rede,Recepção,4.6,8,Sim
+278,2026-05-29,Internet e rede,Sala 2,3.1,8,Sim
+279,2026-05-29,Programas,Recepção,13.9,8,Não
+280,2026-06-01,Internet e rede,Sala 2,2.8,8,Sim
+281,2026-06-01,Programas,Recepção,3.1,8,Sim
+282,2026-06-01,Internet e rede,Sala 2,4.0,8,Sim
+283,2026-06-01,Impressora,Recepção,3.6,8,Sim
+284,2026-06-01,Senha e acesso,Sala 1,2.2,8,Sim
+285,2026-06-01,Computador lento,Sala 1,24.5,8,Não
+286,2026-06-05,Programas,Sala 2,9.2,8,Não
+287,2026-06-05,Senha e acesso,Sala 1,0.9,8,Sim
+288,2026-06-05,Programas,Sala 1,3.5,8,Sim
+289,2026-06-05,Internet e rede,Recepção,8.4,8,Não
+290,2026-06-08,Computador lento,Sala 1,13.2,8,Não
+291,2026-06-08,Senha e acesso,Sala 2,0.7,8,Sim
+292,2026-06-08,Senha e acesso,Sala 2,0.8,8,Sim
+293,2026-06-09,Computador lento,Sala 2,6.4,8,Sim
+294,2026-06-09,Impressora,Sala 2,0.8,8,Sim
+295,2026-06-10,Senha e acesso,Recepção,0.8,8,Sim
+296,2026-06-10,Impressora,Sala 2,4.9,8,Sim
+297,2026-06-15,"Teclado, mouse e monitor",Recepção,1.8,8,Sim
+298,2026-06-15,Computador lento,Recepção,13.9,8,Não
+299,2026-06-15,Impressora,Recepção,3.9,8,Sim
+300,2026-06-15,Programas,Sala 2,5.1,8,Sim
+301,2026-06-15,Programas,Sala 1,3.7,8,Sim
+302,2026-06-15,Computador lento,Sala 1,5.9,8,Sim
+303,2026-06-15,Internet e rede,Sala 1,6.9,8,Sim
+304,2026-06-15,Programas,Sala 1,7.9,8,Sim
+305,2026-06-16,Senha e acesso,Sala 1,1.1,8,Sim
+306,2026-06-17,Impressora,Sala 1,2.7,8,Sim
+307,2026-06-17,Computador lento,Sala 1,4.0,8,Sim
+308,2026-06-17,"Teclado, mouse e monitor",Sala 1,2.5,8,Sim
+309,2026-06-17,Programas,Recepção,1.3,8,Sim
+310,2026-06-18,Senha e acesso,Recepção,0.4,8,Sim
+311,2026-06-19,Computador lento,Sala 1,2.5,8,Sim
+312,2026-06-19,Internet e rede,Recepção,5.4,8,Sim
+313,2026-06-19,Internet e rede,Sala 1,4.3,8,Sim
+314,2026-06-19,Senha e acesso,Sala 2,0.6,8,Sim
+315,2026-06-22,Computador lento,Sala 2,2.4,8,Sim
+316,2026-06-22,Internet e rede,Recepção,4.1,8,Sim
+317,2026-06-22,Computador lento,Sala 1,11.0,8,Não
+318,2026-06-22,Impressora,Sala 2,0.8,8,Sim
+319,2026-06-23,Internet e rede,Recepção,1.7,8,Sim
+320,2026-06-23,Internet e rede,Recepção,1.2,8,Sim
+321,2026-06-24,Senha e acesso,Sala 2,1.3,8,Sim
+322,2026-06-25,Senha e acesso,Recepção,0.9,8,Sim
+323,2026-06-26,"Teclado, mouse e monitor",Sala 1,0.6,8,Sim
+324,2026-06-29,Internet e rede,Sala 1,5.6,8,Sim
+325,2026-06-30,Computador lento,Sala 2,3.1,8,Sim
+326,2026-06-30,Senha e acesso,Sala 2,2.4,8,Sim
+327,2026-06-30,"Teclado, mouse e monitor",Sala 2,1.0,8,Sim
+328,2026-06-30,Impressora,Sala 1,4.0,8,Sim
+329,2026-07-01,Programas,Recepção,1.3,8,Sim
+330,2026-07-01,Impressora,Recepção,4.7,8,Sim
+331,2026-07-02,Programas,Sala 2,4.8,8,Sim
+332,2026-07-02,Senha e acesso,Sala 1,0.6,8,Sim
+333,2026-07-02,Senha e acesso,Recepção,1.0,8,Sim
+334,2026-07-03,Programas,Recepção,3.3,8,Sim
+335,2026-07-06,Internet e rede,Sala 1,12.9,8,Não
+336,2026-07-06,Internet e rede,Sala 1,10.1,8,Não
+337,2026-07-06,Senha e acesso,Sala 1,0.8,8,Sim
+338,2026-07-06,Internet e rede,Sala 2,4.3,8,Sim
+339,2026-07-06,Impressora,Sala 2,5.4,8,Sim
+340,2026-07-07,Impressora,Sala 1,3.4,8,Sim
+341,2026-07-07,Senha e acesso,Sala 2,1.4,8,Sim
+342,2026-07-07,Internet e rede,Recepção,3.5,8,Sim
+343,2026-07-08,Computador lento,Recepção,5.6,8,Sim
+344,2026-07-10,Senha e acesso,Recepção,1.5,8,Sim
+345,2026-07-13,Impressora,Recepção,0.9,8,Sim
+346,2026-07-13,Impressora,Sala 1,2.3,8,Sim
+347,2026-07-13,Impressora,Recepção,4.4,8,Sim
+348,2026-07-13,"Teclado, mouse e monitor",Sala 1,2.3,8,Sim
+349,2026-07-13,Programas,Recepção,6.9,8,Sim
+350,2026-07-13,Internet e rede,Sala 1,2.1,8,Sim
+351,2026-07-13,Internet e rede,Sala 2,1.8,8,Sim
+352,2026-07-14,"Teclado, mouse e monitor",Sala 1,1.2,8,Sim
+353,2026-07-15,Impressora,Sala 1,1.4,8,Sim
+354,2026-07-15,Computador lento,Sala 1,11.8,8,Não
+355,2026-07-16,Internet e rede,Sala 1,5.4,8,Sim
+356,2026-07-16,Computador lento,Sala 1,4.0,8,Sim
+357,2026-07-16,Internet e rede,Recepção,4.0,8,Sim
+358,2026-07-16,"Teclado, mouse e monitor",Sala 2,1.6,8,Sim
+359,2026-07-17,Computador lento,Recepção,9.2,8,Não
+360,2026-07-17,Programas,Sala 2,5.3,8,Sim
+361,2026-07-17,Internet e rede,Recepção,6.4,8,Sim
+362,2026-07-20,"Teclado, mouse e monitor",Sala 2,2.4,8,Sim
+363,2026-07-20,Senha e acesso,Sala 2,1.2,8,Sim
+364,2026-07-20,Internet e rede,Sala 1,2.8,8,Sim
+365,2026-07-20,Computador lento,Sala 2,5.8,8,Sim
+366,2026-07-20,Computador lento,Sala 1,2.5,8,Sim
+367,2026-07-21,Impressora,Recepção,3.6,8,Sim
+368,2026-07-21,"Teclado, mouse e monitor",Recepção,2.4,8,Sim
+369,2026-07-22,Computador lento,Sala 1,8.3,8,Não
+370,2026-07-22,Internet e rede,Recepção,15.7,8,Não
+371,2026-07-22,Programas,Recepção,6.7,8,Sim
+372,2026-07-22,Impressora,Sala 1,0.8,8,Sim
+373,2026-07-23,Impressora,Sala 1,1.4,8,Sim
+374,2026-07-23,Impressora,Recepção,2.4,8,Sim
+375,2026-07-23,Programas,Recepção,5.0,8,Sim
+376,2026-07-23,Programas,Recepção,0.9,8,Sim
+377,2026-07-24,Internet e rede,Sala 1,3.9,8,Sim
+378,2026-07-24,Internet e rede,Recepção,14.6,8,Não
+379,2026-07-27,Programas,Recepção,5.2,8,Sim
+380,2026-07-27,Internet e rede,Sala 1,11.9,8,Não
+381,2026-07-30,"Teclado, mouse e monitor",Sala 2,1.7,8,Sim
+382,2026-07-31,Internet e rede,Sala 2,5.9,8,Sim
+383,2026-08-03,Internet e rede,Sala 1,2.6,8,Sim
+384,2026-08-03,"Teclado, mouse e monitor",Sala 1,1.7,8,Sim
+385,2026-08-04,Programas,Sala 1,6.7,8,Sim
+386,2026-08-04,Computador lento,Sala 1,9.5,8,Não
+387,2026-08-05,"Teclado, mouse e monitor",Sala 1,0.6,8,Sim
+388,2026-08-07,Impressora,Sala 2,2.0,8,Sim
+389,2026-08-07,"Teclado, mouse e monitor",Recepção,1.3,8,Sim
+390,2026-08-10,Programas,Sala 2,2.5,8,Sim
+391,2026-08-10,Programas,Recepção,11.0,8,Não
+392,2026-08-10,Impressora,Recepção,4.1,8,Sim
+393,2026-08-10,Programas,Sala 1,1.7,8,Sim
+394,2026-08-10,Internet e rede,Recepção,8.3,8,Não
+395,2026-08-10,Senha e acesso,Sala 2,0.5,8,Sim
+396,2026-08-10,Internet e rede,Sala 2,5.2,8,Sim
+397,2026-08-11,"Teclado, mouse e monitor",Sala 2,2.0,8,Sim
+398,2026-08-11,"Teclado, mouse e monitor",Sala 2,1.2,8,Sim
+399,2026-08-11,Internet e rede,Sala 2,2.9,8,Sim
+400,2026-08-11,Computador lento,Sala 2,9.9,8,Não
+401,2026-08-12,"Teclado, mouse e monitor",Recepção,3.5,8,Sim
+402,2026-08-12,Programas,Recepção,2.8,8,Sim
+403,2026-08-14,Impressora,Sala 2,1.6,8,Sim
+404,2026-08-14,Computador lento,Sala 1,3.5,8,Sim
+405,2026-08-17,Internet e rede,Sala 1,2.6,8,Sim
+406,2026-08-17,Programas,Sala 2,6.0,8,Sim
+407,2026-08-17,Computador lento,Sala 1,1.8,8,Sim
+408,2026-08-17,Internet e rede,Sala 1,0.8,8,Sim
+409,2026-08-17,Internet e rede,Sala 2,2.4,8,Sim
+410,2026-08-17,Impressora,Recepção,5.1,8,Sim
+411,2026-08-17,Impressora,Sala 1,8.6,8,Não
+412,2026-08-17,Computador lento,Recepção,14.3,8,Não
+413,2026-08-17,Internet e rede,Recepção,10.8,8,Não
+414,2026-08-18,Internet e rede,Sala 1,2.7,8,Sim
+415,2026-08-18,"Teclado, mouse e monitor",Recepção,1.0,8,Sim
+416,2026-08-19,Senha e acesso,Recepção,1.4,8,Sim
+417,2026-08-20,Impressora,Recepção,3.7,8,Sim
+418,2026-08-20,Internet e rede,Sala 1,3.2,8,Sim
+419,2026-08-20,Senha e acesso,Sala 2,1.2,8,Sim
+420,2026-08-21,Computador lento,Sala 1,3.5,8,Sim
+421,2026-08-21,Computador lento,Sala 2,4.2,8,Sim
+422,2026-08-24,Computador lento,Recepção,4.6,8,Sim
+423,2026-08-24,Internet e rede,Sala 1,1.0,8,Sim
+424,2026-08-24,Computador lento,Sala 1,20.1,8,Não
+425,2026-08-24,Internet e rede,Recepção,3.0,8,Sim
+426,2026-08-25,Internet e rede,Sala 1,5.2,8,Sim
+427,2026-08-26,Impressora,Recepção,1.7,8,Sim
+428,2026-08-26,Internet e rede,Sala 1,4.8,8,Sim
+429,2026-08-27,Computador lento,Sala 2,4.6,8,Sim
+430,2026-08-27,Senha e acesso,Sala 1,3.4,8,Sim
+431,2026-08-28,Impressora,Sala 2,4.1,8,Sim
+432,2026-08-28,Internet e rede,Sala 1,4.6,8,Sim
+433,2026-08-28,Internet e rede,Sala 1,7.1,8,Sim
+434,2026-08-31,Computador lento,Sala 1,2.2,8,Sim
+435,2026-08-31,Programas,Sala 2,8.4,8,Não
+436,2026-08-31,Internet e rede,Recepção,5.7,8,Sim
+437,2026-09-01,Computador lento,Sala 2,6.4,8,Sim
+438,2026-09-01,"Teclado, mouse e monitor",Sala 1,3.0,8,Sim
+439,2026-09-02,Programas,Recepção,6.5,8,Sim
+440,2026-09-04,Senha e acesso,Sala 1,1.1,8,Sim
+441,2026-09-07,Senha e acesso,Recepção,0.9,8,Sim
+442,2026-09-07,Internet e rede,Sala 1,5.7,8,Sim
+443,2026-09-07,Senha e acesso,Sala 2,0.6,8,Sim
+444,2026-09-07,Senha e acesso,Sala 1,1.7,8,Sim
+445,2026-09-07,Computador lento,Recepção,8.4,8,Não
+446,2026-09-07,Impressora,Sala 1,1.6,8,Sim
+447,2026-09-07,Internet e rede,Sala 2,2.1,8,Sim
+448,2026-09-07,Impressora,Sala 2,3.3,8,Sim
+449,2026-09-07,Impressora,Recepção,4.7,8,Sim
+450,2026-09-07,Internet e rede,Recepção,5.0,8,Sim
+451,2026-09-08,Computador lento,Sala 2,8.4,8,Não
+452,2026-09-08,Computador lento,Sala 2,5.1,8,Sim
+453,2026-09-08,"Teclado, mouse e monitor",Sala 1,1.1,8,Sim
+454,2026-09-09,Internet e rede,Recepção,1.5,8,Sim
+455,2026-09-11,Computador lento,Sala 1,3.4,8,Sim
+456,2026-09-14,Computador lento,Sala 2,5.5,8,Sim
+457,2026-09-14,Impressora,Recepção,4.3,8,Sim
+458,2026-09-14,Computador lento,Sala 1,12.0,8,Não
+459,2026-09-14,Internet e rede,Sala 2,1.3,8,Sim
+460,2026-09-14,Senha e acesso,Sala 1,1.2,8,Sim
+461,2026-09-14,Senha e acesso,Sala 1,0.3,8,Sim
+462,2026-09-15,Senha e acesso,Sala 2,2.9,8,Sim
+463,2026-09-16,Programas,Sala 2,1.4,8,Sim
+464,2026-09-17,"Teclado, mouse e monitor",Sala 2,13.9,8,Não
+465,2026-09-17,Computador lento,Sala 2,7.3,8,Sim
+466,2026-09-17,Internet e rede,Sala 1,2.0,8,Sim
+467,2026-09-17,Computador lento,Sala 1,3.8,8,Sim
+468,2026-09-17,Internet e rede,Sala 1,3.7,8,Sim
+469,2026-09-18,Impressora,Recepção,4.5,8,Sim
+470,2026-09-21,Computador lento,Sala 1,5.2,8,Sim
+471,2026-09-21,Computador lento,Sala 2,11.8,8,Não
+472,2026-09-21,Senha e acesso,Sala 1,4.5,8,Sim
+473,2026-09-21,Programas,Recepção,3.7,8,Sim
+474,2026-09-21,Impressora,Sala 2,14.9,8,Não
+475,2026-09-23,Impressora,Recepção,2.5,8,Sim
+476,2026-09-23,Senha e acesso,Sala 2,0.3,8,Sim
+477,2026-09-23,Senha e acesso,Sala 2,2.3,8,Sim
+478,2026-09-23,Programas,Sala 2,1.1,8,Sim
+479,2026-09-24,Computador lento,Sala 2,3.2,8,Sim
+480,2026-09-24,Programas,Sala 2,10.5,8,Não
+481,2026-09-24,"Teclado, mouse e monitor",Sala 2,1.6,8,Sim
+482,2026-09-24,Internet e rede,Sala 2,2.1,8,Sim
+483,2026-09-24,Internet e rede,Sala 2,3.1,8,Sim
+484,2026-09-25,"Teclado, mouse e monitor",Sala 1,2.0,8,Sim
+485,2026-09-25,Internet e rede,Recepção,6.8,8,Sim
+486,2026-09-28,Computador lento,Sala 1,10.7,8,Não
+487,2026-09-28,Senha e acesso,Sala 1,1.6,8,Sim
+488,2026-09-28,Impressora,Sala 1,4.4,8,Sim
+489,2026-09-28,Internet e rede,Sala 2,1.3,8,Sim
+490,2026-09-28,"Teclado, mouse e monitor",Sala 1,1.9,8,Sim
+491,2026-09-28,Internet e rede,Sala 2,3.4,8,Sim
+492,2026-09-28,Impressora,Sala 2,2.3,8,Sim
+493,2026-09-28,Internet e rede,Sala 1,4.1,8,Sim
+494,2026-09-28,"Teclado, mouse e monitor",Recepção,2.6,8,Sim
+495,2026-09-29,Programas,Sala 1,4.7,8,Sim
+496,2026-09-29,Internet e rede,Sala 2,3.8,8,Sim
+497,2026-09-30,Computador lento,Sala 2,3.5,8,Sim
+498,2026-09-30,Computador lento,Recepção,3.5,8,Sim
+499,2026-10-01,Internet e rede,Sala 1,4.7,8,Sim
+500,2026-10-02,Computador lento,Sala 1,23.1,8,Não
+501,2026-10-05,Programas,Sala 2,5.0,8,Sim
+502,2026-10-05,Internet e rede,Sala 2,3.9,8,Sim
+503,2026-10-05,Impressora,Sala 1,5.3,8,Sim
+504,2026-10-06,"Teclado, mouse e monitor",Recepção,3.1,8,Sim
+505,2026-10-07,Programas,Recepção,3.1,8,Sim
+506,2026-10-07,Impressora,Sala 2,4.7,8,Sim
+507,2026-10-07,"Teclado, mouse e monitor",Recepção,0.8,8,Sim
+508,2026-10-08,Senha e acesso,Sala 2,1.2,8,Sim
+509,2026-10-08,Impressora,Sala 1,4.4,8,Sim
+510,2026-10-08,Internet e rede,Sala 2,2.6,8,Sim
+511,2026-10-08,Computador lento,Sala 1,11.9,8,Não
+512,2026-10-09,Internet e rede,Sala 1,3.0,8,Sim
+513,2026-10-12,Impressora,Recepção,2.0,8,Sim
+514,2026-10-12,Senha e acesso,Sala 2,0.5,8,Sim
+515,2026-10-12,Computador lento,Recepção,4.9,8,Sim
+516,2026-10-12,Computador lento,Recepção,3.2,8,Sim
+517,2026-10-12,Impressora,Recepção,1.3,8,Sim
+518,2026-10-12,Programas,Recepção,1.9,8,Sim
+519,2026-10-13,Impressora,Sala 2,2.0,8,Sim
+520,2026-10-14,Impressora,Sala 1,1.2,8,Sim
+521,2026-10-14,Programas,Sala 2,2.1,8,Sim
+522,2026-10-15,"Teclado, mouse e monitor",Sala 2,1.2,8,Sim
+523,2026-10-15,Programas,Sala 2,5.1,8,Sim
+524,2026-10-19,"Teclado, mouse e monitor",Sala 2,2.4,8,Sim
+525,2026-10-20,Computador lento,Sala 1,13.3,8,Não
+526,2026-10-21,Senha e acesso,Sala 1,0.7,8,Sim
+527,2026-10-21,Computador lento,Recepção,18.9,8,Não
+528,2026-10-21,Senha e acesso,Recepção,1.7,8,Sim
+529,2026-10-21,Computador lento,Recepção,14.7,8,Não
+530,2026-10-23,Programas,Sala 1,3.8,8,Sim
+531,2026-10-23,Computador lento,Sala 2,3.4,8,Sim
+532,2026-10-23,Internet e rede,Recepção,2.9,8,Sim
+533,2026-10-26,Internet e rede,Sala 1,2.0,8,Sim
+534,2026-10-26,Internet e rede,Recepção,2.3,8,Sim
+535,2026-10-26,Impressora,Sala 2,0.7,8,Sim
+536,2026-10-26,"Teclado, mouse e monitor",Sala 1,0.6,8,Sim
+537,2026-10-26,Internet e rede,Sala 1,4.6,8,Sim
+538,2026-10-26,Internet e rede,Sala 1,6.0,8,Sim
+539,2026-10-26,Internet e rede,Recepção,4.7,8,Sim
+540,2026-10-26,"Teclado, mouse e monitor",Sala 2,2.3,8,Sim
+541,2026-10-27,Programas,Sala 1,4.8,8,Sim
+542,2026-10-27,Senha e acesso,Sala 1,0.5,8,Sim
+543,2026-10-28,Impressora,Recepção,2.1,8,Sim
+544,2026-10-30,Computador lento,Sala 2,8.5,8,Não
+545,2026-11-02,"Teclado, mouse e monitor",Recepção,2.7,8,Sim
+546,2026-11-02,Impressora,Recepção,2.5,8,Sim
+547,2026-11-02,Programas,Sala 1,8.4,8,Não
+548,2026-11-02,"Teclado, mouse e monitor",Sala 1,0.6,8,Sim
+549,2026-11-02,"Teclado, mouse e monitor",Sala 1,1.9,8,Sim
+550,2026-11-03,Internet e rede,Recepção,1.7,8,Sim
+551,2026-11-04,Impressora,Sala 2,0.9,8,Sim
+552,2026-11-04,"Teclado, mouse e monitor",Sala 2,8.4,8,Não
+553,2026-11-04,Impressora,Sala 1,4.1,8,Sim
+554,2026-11-09,"Teclado, mouse e monitor",Sala 2,2.3,8,Sim
+555,2026-11-09,Impressora,Sala 2,4.5,8,Sim
+556,2026-11-09,Senha e acesso,Sala 1,2.6,8,Sim
+557,2026-11-09,Senha e acesso,Sala 1,1.3,8,Sim
+558,2026-11-09,Impressora,Sala 2,1.8,8,Sim
+559,2026-11-09,Programas,Sala 2,7.3,8,Sim
+560,2026-11-09,Computador lento,Sala 2,4.2,8,Sim
+561,2026-11-10,Computador lento,Recepção,16.8,8,Não
+562,2026-11-11,Impressora,Sala 1,9.6,8,Não
+563,2026-11-12,Senha e acesso,Sala 1,0.9,8,Sim
+564,2026-11-13,Senha e acesso,Sala 2,1.0,8,Sim
+565,2026-11-13,Impressora,Sala 1,1.8,8,Sim
+566,2026-11-16,Impressora,Sala 1,3.1,8,Sim
+567,2026-11-16,Computador lento,Recepção,2.6,8,Sim
+568,2026-11-16,Senha e acesso,Sala 1,3.7,8,Sim
+569,2026-11-16,Computador lento,Sala 2,3.7,8,Sim
+570,2026-11-16,Programas,Sala 2,13.8,8,Não
+571,2026-11-16,"Teclado, mouse e monitor",Sala 2,8.2,8,Não
+572,2026-11-16,Internet e rede,Recepção,7.8,8,Sim
+573,2026-11-16,Internet e rede,Sala 2,46.7,8,Não
+574,2026-11-16,Programas,Recepção,5.6,8,Sim
+575,2026-11-17,Internet e rede,Sala 1,6.9,8,Sim
+576,2026-11-17,Impressora,Sala 2,0.7,8,Sim
+577,2026-11-17,Programas,Sala 1,8.6,8,Não
+578,2026-11-18,Programas,Sala 1,2.2,8,Sim
+579,2026-11-18,Programas,Sala 2,5.6,8,Sim
+580,2026-11-19,Programas,Recepção,8.7,8,Não
+581,2026-11-20,Computador lento,Sala 1,29.9,8,Não
+582,2026-11-20,Internet e rede,Sala 2,5.9,8,Sim
+583,2026-11-23,Internet e rede,Sala 1,3.0,8,Sim
+584,2026-11-23,Internet e rede,Sala 1,17.4,8,Não
+585,2026-11-23,Impressora,Sala 1,1.4,8,Sim
+586,2026-11-23,Impressora,Sala 2,10.5,8,Não
+587,2026-11-23,"Teclado, mouse e monitor",Sala 2,1.7,8,Sim
+588,2026-11-23,Internet e rede,Sala 1,7.4,8,Sim
+589,2026-11-23,Computador lento,Sala 1,26.7,8,Não
+590,2026-11-23,Internet e rede,Recepção,2.0,8,Sim
+591,2026-11-24,"Teclado, mouse e monitor",Sala 2,2.9,8,Sim
+592,2026-11-25,Senha e acesso,Recepção,3.7,8,Sim
+593,2026-11-26,Senha e acesso,Sala 2,2.5,8,Sim
+594,2026-11-26,Programas,Recepção,3.3,8,Sim
+595,2026-11-26,Senha e acesso,Sala 2,0.9,8,Sim
+596,2026-11-27,Impressora,Sala 2,3.7,8,Sim
+597,2026-11-30,Internet e rede,Recepção,1.3,8,Sim
+598,2026-11-30,Computador lento,Sala 2,2.5,8,Sim
+599,2026-11-30,Senha e acesso,Sala 2,1.6,8,Sim
+600,2026-11-30,Computador lento,Sala 2,12.6,8,Não
